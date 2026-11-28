@@ -4,7 +4,8 @@ Zorevia Perfume is an online store for men's perfumes, built with the MERN stack
 
 Customers can browse perfumes, add them to a cart, pay by Cash on Delivery or by card, and track their orders. An admin can manage products, stock, orders, coupons and customers from a dashboard.
 
-**Live website:** [https://your-app.vercel.app](https://your-app.vercel.app)
+**Live website:** [https://zorevia-perfume-steel.vercel.app/](https://zorevia-perfume-steel.vercel.app/)
+)
 **Screenshorts:** [Click Here!](https://github.com/mhassantariqofficial/zorevia-perfume/tree/main/docs/screenshots)
 
 ## Demo accounts
